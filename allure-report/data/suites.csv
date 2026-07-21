@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","3449","@sanitylogin","firefox","2026-07-20","passed","2026-07-20","Registration and Login","TCcombine.spec.ts","",""
+"","6353","@smoke@regression registration","firefox","2026-07-20","passed","2026-07-20","Registration and Login","TCcombine.spec.ts","",""
